@@ -3,6 +3,7 @@
 *.o
 *.obj
 *.out
+build/
 
 # VSCode 临时文件
 .vscode/*
@@ -11,7 +12,8 @@
 !.vscode/launch.json
 !.vscode/c_cpp_properties.json
 
-*.txt
+# 文本笔记
+notes/*.txt
 
 # 测试用
 empty.c
